@@ -1,22 +1,34 @@
-# Erdős Problem #1032 — Lean 4 Formalization (JSP-000858)
+# Erdős Problem #1032 — Independent Supplementary Lean 4 Formalization (JSP-000858)
 
-> **AI 主导 (AI-led Formalization)**: This Lean 4 formalization was autonomously authored and verified by an AI system under human supervision. The underlying mathematical disproof is entirely due to **Ethan Yang (2026-10-24)**; this repository contributes only the machine-checked Lean 4 formalization.
+> **AI 主导 · 独立补充复现 (AI-led Independent Supplementary Formalization)**:
+> This repository is an **independent supplementary Lean 4.36.0 formalization** authored and verified by an AI system under human supervision.
+>
+> **Prior External Formalizations**: The underlying mathematical disproof by **Ethan Yang (2026-10-24)** and the Erdős #1032 minimum-degree tradeoff had **already been formalized in Lean 4 externally** prior to this repository:
+> - **Ethan Yang's official Lean 4 repository** (verified on Conjectures.io `2026-10-24`, approved `2026-10-26`): https://github.com/ethn-y/erdos-1032
+> - **Palomar Registry entry** (`2026-12-13`, includes Erdős #1032 with `IsKCritical` verbatim): https://palomar-registry.org/entry?id=PALOMAR-2026-12-13-000011&version=1
+> - **Earlier Comparator-audited Lean 4.30.0-rc2 formalization**: https://github.com/lechmazur/erdos_1032
+>
+> This repository is retained purely as a clean, standalone **Lean 4.36.0** independent replication and supplementary reference (with tightened local branching bounds $\le 7n$ edges and $\le 4$ children per step) and makes **no claim of priority** over the mathematical proof or prior Lean 4 formalizations.
 
 ## Overview
 
-This repository contains a complete, unconditional, zero-`sorry` Lean 4 formalization of the disproof of **Erdős Problem #1032** (**JSP-000858**):
+This repository contains a complete, unconditional, zero-`sorry` Lean 4.36.0 formalization of the disproof of **Erdős Problem #1032** (**JSP-000858**):
 
 > *Does there exist a 4-chromatic critical graph $G$ on $n$ vertices (for sufficiently large $n$) with minimum degree $\delta(G) \gg n$?*
 
-**Answer: No (`¬ erdos_1032_stmt`).** Every finite non-3-colorable graph on $n$ vertices contains a non-3-colorable subgraph with at most $O(n)$ edges (explicitly, a sparse certificate with edge bound $c(b) \cdot n$ for an explicit constant $c(b)$), which rules out any 4-critical graph with minimum degree $\ge c \cdot n$ for any fixed $c > 0$ and sufficiently large $n$.
+**Answer: No (`¬ erdos_1032_stmt`).** Every finite non-3-colorable graph on $n$ vertices contains a non-3-colorable subgraph with at most $O(n)$ edges, ruling out any 4-critical graph with minimum degree $\ge c \cdot n$ for any fixed $c > 0$ and sufficiently large $n$.
 
 ## Attribution & Provenance
 
 - **Original Mathematical Proof**: Ethan Yang (2026-10-24), 7-page elementary disproof via 2-SAT unsatisfiable cores and sparse non-3-colorability certificates:
   - Conjectures.io record: https://conjectures.io/results/e76a593e-d1f7-4946-b724-a86f2b8ec5f8
   - Proof PDF: https://conjectures.io/v1/results/e76a593e-d1f7-4946-b724-a86f2b8ec5f8/pdfs/f6c136f7-f6cb-4058-9e9b-d6241ef8c153
+- **Prior Lean 4 Formalizations**:
+  - https://github.com/ethn-y/erdos-1032 (Ethan Yang, Oct 2026)
+  - https://palomar-registry.org/entry?id=PALOMAR-2026-12-13-000011&version=1 (Palomar, Dec 2026)
+  - https://github.com/lechmazur/erdos_1032 (Lech Mazur, Lean 4.30.0-rc2)
 - **Formal Statement Alignment**: `Erdos1032/Defs.lean` reproduces verbatim the definitions (`IsCriticalEdges`, `IsCriticalEdge`, `Subgraph.IsCriticalVerts`, `Subgraph.IsCriticalVertex`, `IsCritical`, `IsKCritical`, and `erdos_1032_stmt`) from [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1032.lean).
-- **Formalization**: AI-led Lean 4 formalization (`leanprover/lean4:v4.36.0`, Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`).
+- **This Supplementary Formalization**: AI-led independent Lean 4.36.0 formalization (Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`).
 
 ## File Structure
 
