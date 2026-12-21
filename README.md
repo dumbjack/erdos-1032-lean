@@ -1,8 +1,12 @@
 # Erdős Problem #1032 — Independent Supplementary Lean 4 Formalization (JSP-000858)
 
-> **AI 主导 · 独立补充复现 (AI-led Independent Supplementary Formalization)**:
-> This repository is an **independent supplementary Lean 4.36.0 formalization** authored and verified by an AI system under human supervision.
->
+**Human-directed project · AI-generated Lean proofs**
+
+Hong Haomiao (洪浩淼, [@dumbjack](https://github.com/dumbjack)) selected the problem, defined the criteria for ranking research problems, and organized the multi-agent workflow. He maintains this repository and provided the computing resources and model budget.
+
+AI agents generated the Lean proofs for this independent replication of Ethan Yang’s disproof. Earlier formalizations are listed below. The maintainer relies on the reported mechanical checks. He has not independently reviewed the mathematical argument and does not claim to understand the full proof.
+
+**独立补充复现**　洪浩淼负责选题与多智能体调度，AI 生成本仓库的 Lean 证明。原数学证明与先前形式化的署名见下文。
 > **Prior External Formalizations**: The underlying mathematical disproof by **Ethan Yang (2026-10-24)** and the Erdős #1032 minimum-degree tradeoff had **already been formalized in Lean 4 externally** prior to this repository:
 > - **Ethan Yang's official Lean 4 repository** (verified on Conjectures.io `2026-10-24`, approved `2026-10-26`): https://github.com/ethn-y/erdos-1032
 > - **Palomar Registry entry** (`2026-12-13`, includes Erdős #1032 with `IsKCritical` verbatim): https://palomar-registry.org/entry?id=PALOMAR-2026-12-13-000011&version=1
@@ -28,7 +32,7 @@ This repository contains a complete, unconditional, zero-`sorry` Lean 4.36.0 for
   - https://palomar-registry.org/entry?id=PALOMAR-2026-12-13-000011&version=1 (Palomar, Dec 2026)
   - https://github.com/lechmazur/erdos_1032 (Lech Mazur, Lean 4.30.0-rc2)
 - **Formal Statement Alignment**: `Erdos1032/Defs.lean` reproduces verbatim the definitions (`IsCriticalEdges`, `IsCriticalEdge`, `Subgraph.IsCriticalVerts`, `Subgraph.IsCriticalVertex`, `IsCritical`, `IsKCritical`, and `erdos_1032_stmt`) from [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1032.lean).
-- **This Supplementary Formalization**: AI-led independent Lean 4.36.0 formalization (Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`).
+- **This Supplementary Formalization**: Independent, AI-generated Lean 4.36.0 formalization (Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`).
 
 ## File Structure
 
