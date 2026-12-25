@@ -1,39 +1,69 @@
-schema_version: "0.4"
-kind: formalization
-title: "Disproof of Erdős Problem #1032: 4-Critical Graphs Have Minimum Degree o(n)"
-summary: >
-  Formal Lean 4 disproof of Erdős Problem #1032 showing that no constant c > 0
-  admits infinitely many 4-chromatic critical graphs G on n vertices with
-  G.minDegree >= c * n, formalizing the sparse 2-SAT / 3-coloring obstruction
-  argument of Ethan Yang (2026).
-licence: Apache-2.0
-authors:
-  - name: "洪浩淼 (Hong Haomiao)"
-    github: dumbjack
-    role: author
-    contact: "https://github.com/dumbjack"
-maintainers:
-  - name: "洪浩淼 (Hong Haomiao)"
-    github: dumbjack
-    contact: "https://github.com/dumbjack"
+version: "v0.4"
+
+project:
+  name: "Disproof of Erdős Problem #1032: 4-Critical Graphs Have Minimum Degree o(n)"
+  description: >-
+    Unconditional Lean 4.36.0 formalization refuting Erdős Problem #1032
+    (JSP-000858). Proves that no constant c > 0 admits infinitely many
+    4-chromatic critical graphs G on n vertices with G.minDegree ≥ c * n,
+    formalizing the sparse 2-SAT / 3-coloring obstruction argument of Ethan Yang
+    (2026) using only the three standard Lean axioms.
+  authors: ["洪浩淼 (Hong Haomiao)"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["洪浩淼 (Hong Haomiao)"]
+
+classification:
+  arxiv: ["math.CO", "math.LO"]
+  msc2020: ["05C15", "05C35", "03B35"]
+
 sources:
-  - type: web
-    title: "Erdős Problem #1032"
-    url: "https://www.erdosproblems.com/1032"
-    relation: problem_statement
-  - type: repository
-    title: "google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/1032.lean)"
-    url: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1032.lean"
-    relation: problem_statement
+  - title: "Erdős Problem #1032"
+    location: "https://www.erdosproblems.com/1032"
+    type: "web post"
+    relationship: background
+    note: "Original Erdős problem statement asking whether 4-chromatic critical graphs on n vertices can have minimum degree ≥ c * n."
+  - title: "google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/1032.lean)"
+    location: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1032.lean"
+    type: "repository"
+    relationship: adapts
+    note: "Reference Formal Conjectures statement of Erdős Problem #1032; Challenge.lean mirrors IsKCritical and erdos_1032_stmt directly."
+
+status:
+  scope: >-
+    Unconditionally refutes erdos_1032 (4-critical graphs with linear minimum
+    degree). Does not claim a resolution for the 5-critical variant.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
 automation:
-  assisted: true
-  scope: formalization
-  details: "Formalized in Lean 4.36.0 with AI assistance and fully machine-checked against Mathlib."
+  methods:
+    - method: agent
+      models: ["AI-generated Lean 4 formalization"]
+      framework: "AI-assisted Lean 4 proof development and Lean 4.36.0 Palomar packaging"
+      tool_setup: "Lean 4.36.0 build, Comparator check, and axiom audit."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "GCP Linux CPU (16 vCPU, 62 GiB RAM)"
+      prompting_notes: "Formalize the elementary sparse 2-SAT / 3-coloring obstruction disproof of Erdős #1032 in Lean 4.36.0 and verify via Comparator."
+  spend_usd: "not tracked"
+  notes: "洪浩淼 (Hong Haomiao) (GitHub: dumbjack) coordinated the formalization workflow and serves as project maintainer. Verification used automated Lean 4.36.0 builds and Comparator checks; no independent human mathematical review is claimed."
+
+fidelity:
+  divergences: "Proves the negation of Erdos1032.erdos_1032 (`¬ erdos_1032_stmt`). Does not address the 5-critical variant."
+
 review:
   status: "Machine-checked; no independent human mathematical review claimed"
-keywords:
-  - erdos-problems
-  - graph-theory
-  - chromatic-number
-  - critical-graphs
-  - lean4
+  reviewers: []
+  notes: "Built cleanly on Lean 4.36.0 with module headers on all Lean source files, zero sorry in Solution, and only the three standard Lean axioms."
+
+alignment:
+  namespace: Erdos1032
+  statements:
+    - source: "Formal Conjectures negation of Erdos1032.erdos_1032"
+      lean: "Erdos1032.not_erdos_1032"
+      module: "Solution"
+      status: "complete"
+
+acknowledgements: "Paul Erdős, Ethan Yang, Formal Conjectures authors, Lean and Mathlib contributors."
