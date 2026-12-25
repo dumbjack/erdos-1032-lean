@@ -1,7 +1,7 @@
 # Erdős Problem #1032 — Independent Supplementary Lean 4 Formalization (JSP-000858)
 
 > **AI 主导 · 独立补充复现 (AI-led Independent Supplementary Formalization)**:
-> This repository is an **independent supplementary Lean 4.36.0 formalization** authored and verified by an AI system under human supervision.
+> This repository is an **independent supplementary Lean 4.36.0 formalization**. **洪浩淼 (Hong Haomiao)** (GitHub: `dumbjack`) selected the problem, verified statement alignment with `formal-conjectures`, supervised the formalization workflow, and packaged/maintains the repository; the AI system generated and iteratively verified the Lean 4 proof code under Lean's kernel and Comparator.
 >
 > **Prior External Formalizations**: The underlying mathematical disproof by **Ethan Yang (2026-10-24)** and the Erdős #1032 minimum-degree tradeoff had **already been formalized in Lean 4 externally** prior to this repository:
 > - **Ethan Yang's official Lean 4 repository** (verified on Conjectures.io `2026-10-24`, approved `2026-10-26`): https://github.com/ethn-y/erdos-1032
@@ -16,7 +16,7 @@ This repository contains a complete, unconditional, zero-`sorry` Lean 4.36.0 for
 
 > *Does there exist a 4-chromatic critical graph $G$ on $n$ vertices (for sufficiently large $n$) with minimum degree $\delta(G) \gg n$?*
 
-**Answer: No (`¬ erdos_1032_stmt`).** Every finite non-3-colorable graph on $n$ vertices contains a non-3-colorable subgraph with at most $O(n)$ edges, ruling out any 4-critical graph with minimum degree $\ge c \cdot n$ for any fixed $c > 0$ and sufficiently large $n$.
+**Answer: No (`¬ erdos_1032_stmt`).** For any fixed $c > 0$ and sufficiently large $n$, every finite non-3-colorable graph on $n$ vertices with minimum degree at least $c \cdot n$ contains a non-3-colorable subgraph with $O(n)$ edges (where the implied constant may depend on $c$; specifically `sparse_obstruction_of_non3colorable` yields at most $7n \cdot T(b)$ edges under minimum degree $d \ge 2$ and $2n < b \lfloor d/2 \rfloor$), ruling out any 4-critical graph with minimum degree $\ge c \cdot n$.
 
 ## Attribution & Provenance
 

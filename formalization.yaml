@@ -17,6 +17,14 @@ classification:
   msc2020: ["05C15", "05C35", "03B35"]
 
 sources:
+  - title: "Disproof of Erdős Problem #1032 via sparse 2-SAT and 3-coloring obstructions"
+    authors: ["Ethan Yang"]
+    id: "https://conjectures.io/results/e76a593e-d1f7-4946-b724-a86f2b8ec5f8"
+    location: "https://conjectures.io/results/e76a593e-d1f7-4946-b724-a86f2b8ec5f8"
+    type: "web post"
+    relationship: formalizes
+    author_endorsement: "not-contacted"
+    note: "Primary mathematical proof formalized in this repository (Ethan Yang, 2026-10-24, 7-page elementary disproof via 2-SAT unsatisfiable cores and sparse non-3-colorability certificates; PDF at https://conjectures.io/v1/results/e76a593e-d1f7-4946-b724-a86f2b8ec5f8/pdfs/f6c136f7-f6cb-4058-9e9b-d6241ef8c153)."
   - title: "Erdős Problem #1032"
     location: "https://www.erdosproblems.com/1032"
     type: "web post"
@@ -27,6 +35,17 @@ sources:
     type: "repository"
     relationship: adapts
     note: "Reference Formal Conjectures statement of Erdős Problem #1032; Challenge.lean mirrors IsKCritical and erdos_1032_stmt directly."
+
+related_formalizations:
+  - id: "https://github.com/ethn-y/erdos-1032"
+    relationship: "independent"
+    note: "Earlier official Lean 4 formalization by Ethan Yang (Oct 2026); this repository is an independent Lean 4.36.0 replication developed from scratch."
+  - id: "https://palomar-registry.org/entry?id=PALOMAR-2026-12-13-000011&version=1"
+    relationship: "independent"
+    note: "Earlier Palomar Registry entry (Dec 2026) covering Erdős #1032 with IsKCritical verbatim; this repository is an independent replication."
+  - id: "https://github.com/lechmazur/erdos_1032"
+    relationship: "independent"
+    note: "Earlier Comparator-audited Lean 4.30.0-rc2 formalization by Lech Mazur; this repository is an independent Lean 4.36.0 replication."
 
 status:
   scope: >-
@@ -48,7 +67,7 @@ automation:
         hardware: "GCP Linux CPU (16 vCPU, 62 GiB RAM)"
       prompting_notes: "Formalize the elementary sparse 2-SAT / 3-coloring obstruction disproof of Erdős #1032 in Lean 4.36.0 and verify via Comparator."
   spend_usd: "not tracked"
-  notes: "洪浩淼 (Hong Haomiao) (GitHub: dumbjack) coordinated the formalization workflow and serves as project maintainer. Verification used automated Lean 4.36.0 builds and Comparator checks; no independent human mathematical review is claimed."
+  notes: "洪浩淼 (Hong Haomiao) (GitHub: dumbjack) selected the problem, verified statement alignment against Formal Conjectures, supervised the workflow, and packaged/maintains the repository. The AI system generated and iteratively checked the Lean 4.36.0 proof under Lean kernel and Comparator verification; no independent human mathematical review is claimed."
 
 fidelity:
   divergences: "Proves the negation of Erdos1032.erdos_1032 (`¬ erdos_1032_stmt`). Does not address the 5-critical variant."
