@@ -1,7 +1,12 @@
-import Mathlib.Data.Finset.Card
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Fintype.Card
-import Mathlib.Logic.Relation
+module
+
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Fintype.Card
+public import Mathlib.Logic.Relation
+
+
+@[expose] public section
 
 /-!
 # Sparse Unsatisfiable Cores for 2-SAT (Lemma 3.1 of Ethan Yang, 2026)

@@ -1,7 +1,12 @@
-import Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex
-import Mathlib.Combinatorics.SimpleGraph.Finite
-import Mathlib.Basic.Real.Basic
-import Mathlib.Order.Filter.AtTopBot.Basic
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex
+public import Mathlib.Combinatorics.SimpleGraph.Finite
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Order.Filter.AtTopBot.Basic
+
+
+@[expose] public section
 
 /-!
 Exact definitions and statement for Erdős Problem #1032 (JSP-000858),

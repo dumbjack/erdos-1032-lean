@@ -1,4 +1,8 @@
-import Erdos1032.Defs
-import Erdos1032.TwoSat
-import Erdos1032.SparseCert
-import Erdos1032.Main
+module
+
+public import Erdos1032.Defs
+public import Erdos1032.TwoSat
+public import Erdos1032.SparseCert
+public import Erdos1032.Main
+
+@[expose] public section

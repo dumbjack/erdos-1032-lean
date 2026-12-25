@@ -1,8 +1,13 @@
-import Erdos1032.Defs
-import Erdos1032.SparseCert
-import Mathlib.Combinatorics.SimpleGraph.DegreeSum
-import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import Mathlib.Tactic.Linarith
+module
+
+public import Erdos1032.Defs
+public import Erdos1032.SparseCert
+public import Mathlib.Combinatorics.SimpleGraph.DegreeSum
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import Mathlib.Tactic.Linarith
+
+
+@[expose] public section
 
 /-!
 # Disproof of Erdős Problem #1032 (JSP-000858)

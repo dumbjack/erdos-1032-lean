@@ -1,0 +1,39 @@
+schema_version: "0.4"
+kind: formalization
+title: "Disproof of Erdős Problem #1032: 4-Critical Graphs Have Minimum Degree o(n)"
+summary: >
+  Formal Lean 4 disproof of Erdős Problem #1032 showing that no constant c > 0
+  admits infinitely many 4-chromatic critical graphs G on n vertices with
+  G.minDegree >= c * n, formalizing the sparse 2-SAT / 3-coloring obstruction
+  argument of Ethan Yang (2026).
+licence: Apache-2.0
+authors:
+  - name: "洪浩淼 (Hong Haomiao)"
+    github: dumbjack
+    role: author
+    contact: "https://github.com/dumbjack"
+maintainers:
+  - name: "洪浩淼 (Hong Haomiao)"
+    github: dumbjack
+    contact: "https://github.com/dumbjack"
+sources:
+  - type: web
+    title: "Erdős Problem #1032"
+    url: "https://www.erdosproblems.com/1032"
+    relation: problem_statement
+  - type: repository
+    title: "google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/1032.lean)"
+    url: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1032.lean"
+    relation: problem_statement
+automation:
+  assisted: true
+  scope: formalization
+  details: "Formalized in Lean 4.36.0 with AI assistance and fully machine-checked against Mathlib."
+review:
+  status: "Machine-checked; no independent human mathematical review claimed"
+keywords:
+  - erdos-problems
+  - graph-theory
+  - chromatic-number
+  - critical-graphs
+  - lean4
