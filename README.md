@@ -20,7 +20,7 @@ This repository contains a complete, unconditional, zero-`sorry` Lean 4.36.0 for
 
 > *Does there exist a 4-chromatic critical graph $G$ on $n$ vertices (for sufficiently large $n$) with minimum degree $\delta(G) \gg n$?*
 
-**Answer: No (`¬ erdos_1032_stmt`).** Every finite non-3-colorable graph on $n$ vertices contains a non-3-colorable subgraph with at most $O(n)$ edges, ruling out any 4-critical graph with minimum degree $\ge c \cdot n$ for any fixed $c > 0$ and sufficiently large $n$.
+**Answer: No (`¬ erdos_1032_stmt`).** For any fixed $c > 0$ and sufficiently large $n$, every finite non-3-colorable graph on $n$ vertices with minimum degree at least $c \cdot n$ contains a non-3-colorable subgraph with $O(n)$ edges (where the implied constant may depend on $c$; specifically `sparse_obstruction_of_non3colorable` yields at most $7n \cdot T(b)$ edges under minimum degree $d \ge 2$ and $2n < b \lfloor d/2 \rfloor$), ruling out any 4-critical graph with minimum degree $\ge c \cdot n$.
 
 ## Attribution & Provenance
 
