@@ -37,6 +37,9 @@ sources:
     note: "Reference Formal Conjectures statement of Erdős Problem #1032; Challenge.lean mirrors IsKCritical and erdos_1032_stmt directly."
 
 related_formalizations:
+  - id: "https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000195&version=1"
+    relationship: independent
+    note: "Registered proof associated with Ethan Yang’s solution to the four-color case, cited in Formal Conjectures PR 11381."
   - id: "https://github.com/ethn-y/erdos-1032"
     relationship: "independent"
     note: "Earlier official Lean 4 formalization by Ethan Yang (Oct 2026); this repository is an independent Lean 4.36.0 replication developed from scratch."
@@ -58,8 +61,7 @@ status:
 automation:
   methods:
     - method: agent
-      models: ["AI-generated Lean 4 formalization"]
-      framework: "AI-assisted Lean 4 proof development and Lean 4.36.0 Palomar packaging"
+      framework: "AI-generated Lean 4 proofs and Lean 4.36.0 Palomar packaging"
       tool_setup: "Lean 4.36.0 build, Comparator check, and axiom audit."
       cost:
         wall_time: "not tracked"
@@ -67,7 +69,7 @@ automation:
         hardware: "GCP Linux CPU (16 vCPU, 62 GiB RAM)"
       prompting_notes: "Formalize the elementary sparse 2-SAT / 3-coloring obstruction disproof of Erdős #1032 in Lean 4.36.0 and verify via Comparator."
   spend_usd: "not tracked"
-  notes: "洪浩淼 (Hong Haomiao) (GitHub: dumbjack) selected the problem, verified statement alignment against Formal Conjectures, supervised the workflow, and packaged/maintains the repository. The AI system generated and iteratively checked the Lean 4.36.0 proof under Lean kernel and Comparator verification; no independent human mathematical review is claimed."
+  notes: "Hong Haomiao (洪浩淼, @dumbjack) directed the project and maintains the repository. AI agents generated and debugged the Lean proof, compared the statements and ran verification. The model version was not recorded in this project. The mathematical argument is due to Ethan Yang. No independent human mathematical review is claimed."
 
 fidelity:
   divergences: "Proves the negation of Erdos1032.erdos_1032 (`¬ erdos_1032_stmt`). Does not address the 5-critical variant."

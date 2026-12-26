@@ -12,7 +12,7 @@
 
 ## Overview
 
-This repository contains a complete, unconditional, zero-`sorry` Lean 4.36.0 formalization of the disproof of **Erdős Problem #1032** (**JSP-000858**):
+This repository contains a complete, unconditional Lean 4.36.0 formalization of the disproof of **Erdős Problem #1032** (**JSP-000858**):
 
 > *Does there exist a 4-chromatic critical graph $G$ on $n$ vertices (for sufficiently large $n$) with minimum degree $\delta(G) \gg n$?*
 
@@ -58,3 +58,5 @@ lake exe cache get
 lake build
 lake env leanchecker Erdos1032.Main
 ```
+
+The zero-placeholder check covers the solution. The separate `Challenge.lean` file states the comparison target with an intentional placeholder.
